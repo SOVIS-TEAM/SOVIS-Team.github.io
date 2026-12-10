@@ -640,6 +640,16 @@ body{touch-action:manipulation}
 .phase h3{font-size:17px;font-weight:700;letter-spacing:-.028em;margin-bottom:6px}
 .phase p{font-size:15.5px;color:var(--ink-2);line-height:1.74}
 .phase p b{color:var(--ink);font-weight:700}
+.awgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px}
+.awgrid li{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.awgrid img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);background:var(--line)}
+.awgrid time{display:block;margin-top:18px;font-size:13.5px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.awgrid h3{margin-top:6px;font-size:17px;font-weight:700;letter-spacing:-.028em;line-height:1.45}
+.awgrid p{margin-top:6px;font-size:15px;line-height:1.7;color:var(--ink-2)}
+.awgrid .src{margin-top:10px;font-size:14.5px;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.awgrid .cr{margin-top:6px;font-size:13px;color:var(--ink-3)}
+@media(max-width:1000px){.awgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.awgrid{grid-template-columns:minmax(0,1fr)}}
 .chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px 20px}
 @media(max-width:520px){.chart{padding:20px 18px 18px}}
 .chart figcaption{font-size:16.5px;font-weight:800;letter-spacing:-.03em}
@@ -1435,7 +1445,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
           <ul class="sub">
             <li><a href="#intro">SOVIS 소개</a></li>
             <li><a href="#values">우리의 가치</a></li>
-            <li><a href="#history">걸어온 길</a></li>
+            <li><a href="#history">걸어온 길</a></li><li><a href="#awards">수상과 현장</a></li>
             <li><a href="#team">팀</a></li>
             <li><a href="#contact">문의</a></li>
           </ul>
@@ -1479,7 +1489,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
 
 <div class="mmenu" id="navmenu">
   <nav aria-label="전체 메뉴">
-    <div class="mm-g"><a href="#/about">소개</a><ul><li><a href="#intro">SOVIS 소개</a></li><li><a href="#values">우리의 가치</a></li><li><a href="#history">걸어온 길</a></li><li><a href="#team">팀</a></li><li><a href="#contact">문의</a></li></ul></div>
+    <div class="mm-g"><a href="#/about">소개</a><ul><li><a href="#intro">SOVIS 소개</a></li><li><a href="#values">우리의 가치</a></li><li><a href="#history">걸어온 길</a></li><li><a href="#awards">수상과 현장</a></li><li><a href="#team">팀</a></li><li><a href="#contact">문의</a></li></ul></div>
     <div class="mm-g"><a href="#/android">제품</a><ul><li><a href="#/android">Android 버전</a></li><li><a href="#/windows">Windows 버전</a></li><li><a href="#demo">체험하기</a></li><li><a href="#android-compare">두 버전 비교</a></li></ul></div>
     <div class="mm-g"><a href="#/tech">기술</a><ul><li><a href="#how">작동 원리</a></li><li><a href="#modes">표현 모드</a></li><li><a href="#principles">설계 원칙</a></li></ul></div>
     <div class="mm-g"><a href="#/research">검증</a><ul><li><a href="#tests">사용자 테스트</a></li><li><a href="#field">당사자 실증</a></li></ul></div>
@@ -1534,12 +1544,14 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
   <div class="nws-in">
     <div class="nws-head"><h2 id="nwsH">새 소식</h2><a class="more" href="#/news">더 보기 +</a></div>
     <ul class="nws-list" data-stagger>
+            <li class="rv"><a href="#awards"><time datetime="2026-12-04">2026.12.04</time><b>서울 중구수어통역센터 시연</b><span>센터를 찾아 SoundVisualizer를 함께 써 보고 의견을 들었습니다.</span></a></li>
             <li class="rv"><a href="#/news/release"><time datetime="2026-11-27">2026.11.27</time><b>SoundVisualizer for Windows v2.3.4 공개</b><span>포터블 버전이 업데이트한 뒤에도 exe 하나 그대로 남습니다.</span></a></li>
             <li class="rv"><a href="#/news/release"><time datetime="2026-11-27">2026.11.27</time><b>SoundVisualizer for Windows v2.3.3 공개</b><span>exe 하나로 켜지는 포터블 버전을 함께 내, PC방에서도 압축을 풀지 않고 바로 실행됩니다.</span></a></li>
             <li class="rv"><a href="#/news/release"><time datetime="2026-11-26">2026.11.26</time><b>SoundVisualizer for Android v1.10.0 공개</b><span>도움말의 ‘업데이트 확인’으로 설치한 스토어에서 새 버전을 확인합니다. 인터넷 권한은 여전히 없습니다.</span></a></li>
             <li class="rv"><a href="#/news/release"><time datetime="2026-11-26">2026.11.26</time><b>SoundVisualizer for Windows v2.3.2 공개</b><span>앱 아이콘을 원래 로고로 되돌리고, 작업 표시줄과 탐색기에서 작게도 잘 보이게 했습니다.</span></a></li>
             <li class="rv"><a href="#/news/release"><time datetime="2026-11-26">2026.11.26</time><b>SoundVisualizer for Windows v2.3.1 공개</b><span>앱 안에서 새 버전을 확인하고 바로 업데이트하며, 창을 최대화하거나 크기를 바꿀 수 있습니다. 아이콘도 잘 보이게 바꿨습니다.</span></a></li>
             <li class="rv"><a href="#/news/release"><time datetime="2026-11-26">2026.11.26</time><b>SoundVisualizer for Android v1.9.2 공개</b><span>작은 화면과 긴 언어에서 튜토리얼과 탭 배치를 고치고, 16개 언어 도움말을 최신으로 맞췄습니다.</span></a></li>
+            <li class="rv"><a href="#/news/award"><time datetime="2026-11-25">2026.11.25</time><b>제13회 전국 ICT융합 공모전 장려상</b><span>제5회 충북AI성과발표회 시상금 전달식에서 상을 받았습니다.</span></a></li>
             <li class="rv"><a href="#/news/release"><time datetime="2026-11-24">2026.11.24</time><b>SoundVisualizer for Windows v2.2 공개</b><span>모니터를 두 대 이상 쓰면 오버레이를 표시할 모니터를 선택할 수 있습니다.</span></a></li>
             <li class="rv"><a href="#/news/press"><time datetime="2026-11-19">2026.11.19</time><b>게임조선에 기사가 실렸습니다</b><span>SoundVisualizer의 기능과 개발 과정을 소개한 기사입니다.</span></a></li>
             <li class="rv"><a href="#/news/release"><time datetime="2026-11-18">2026.11.18</time><b>SoundVisualizer for Android v1.9.0 공개</b><span>스토어 출시를 위해 앱 ID와 서명 키를 바꿨습니다. 예전 앱은 지우고 새로 설치해 주세요.</span></a></li>
@@ -1556,9 +1568,9 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
   <div class="dlc-in"><div class="dlc-box">
     <div class="nws-head"><h2 id="dlcH">누적 다운로드</h2><span class="dlc-src">GitHub Releases 기준</span></div>
     <ul class="dlc-list">
-      <li><div class="it"><span class="k">전체</span><b><span data-dl="all">473</span><small>회</small></b></div></li>
-      <li><a class="it" href="#/android"><span class="k">Android</span><b><span data-dl="android">298</span><small>회</small></b></a></li>
-      <li><a class="it" href="#/windows"><span class="k">Windows</span><b><span data-dl="windows">175</span><small>회</small></b></a></li>
+      <li><div class="it"><span class="k">전체</span><b><span data-dl="all">624</span><small>회</small></b></div></li>
+      <li><a class="it" href="#/android"><span class="k">Android</span><b><span data-dl="android">390</span><small>회</small></b></a></li>
+      <li><a class="it" href="#/windows"><span class="k">Windows</span><b><span data-dl="windows">234</span><small>회</small></b></a></li>
     </ul>
   </div></div>
 </section>
@@ -1654,16 +1666,29 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
       <li class="rv"><h3>2026.03</h3><ul><li>동국대학교 공개SW프로젝트 수업에서 Windows 앱 개발 시작</li></ul></li>
       <li class="rv"><h3>2026.05</h3><ul><li>국립서울농학교 1차 사용자 테스트 (19~20일)</li><li>들은 의견을 반영해 고친 뒤 2차 테스트 (29일)</li></ul></li>
       <li class="rv"><h3>2026.06</h3><ul><li><b>Windows v1.0</b> 공개, 소스 코드를 AGPL-3.0으로 공개</li></ul></li>
-      <li class="rv"><h3>2026.08</h3><ul><li><b>Windows v1.1</b> 공개 (26일)</li></ul></li>
+      <li class="rv"><h3>2026.08</h3><ul><li><b>Windows v1.1</b> 공개 (26일)</li><li>2026 달서 전국 대학생 AI활용 아이디어 콘테스트 은상 (27일)</li></ul></li>
       <li class="rv"><h3>2026.09</h3><ul><li><b>Android v1.0.0</b> 공개 (15일)</li></ul></li>
       <li class="rv"><h3>2026.10</h3><ul><li><b>Android v1.6.0</b> 외부 사운드 모드 (6일)</li><li><b>Android v1.7.2</b> 공개 (13일)</li><li><b>Windows v2.0</b> 공개 (15일)</li><li>Android 앱으로 당사자 실증 (21일)</li><li><b>Android v1.8.0</b> 공개 (22일)</li></ul></li>
-      <li class="now rv"><h3>2026.11</h3><ul><li>2026 장애인 분야 해커톤 입선 (10일)</li><li><b>Android v1.8.4</b>·<b>Windows v2.1.1</b> 공개 (11일)</li><li><b>Android v1.9.0</b> 공개 (18일)</li><li><b>Windows v2.2</b> 공개 (24일)</li><li><b>Android v1.9.2</b> 공개 (26일)</li><li><b>Windows v2.3.1</b> 공개 (26일)</li><li><b>Android v1.10.0</b> 공개 (26일)</li><li><b>Windows v2.3.2</b> 공개 (26일)</li><li><b>Windows v2.3.3</b> 포터블 버전 공개 (27일)</li><li><b>Windows v2.3.4</b> 공개 (27일)</li></ul></li>
+      <li class="rv"><h3>2026.11</h3><ul><li>2026 장애인 분야 해커톤 입선 (10일)</li><li><b>Android v1.8.4</b>·<b>Windows v2.1.1</b> 공개 (11일)</li><li><b>Android v1.9.0</b> 공개 (18일)</li><li><b>Windows v2.2</b> 공개 (24일)</li><li>제13회 전국 ICT융합 공모전 장려상 (25일)</li><li><b>Android v1.9.2</b> 공개 (26일)</li><li><b>Windows v2.3.1</b> 공개 (26일)</li><li><b>Android v1.10.0</b> 공개 (26일)</li><li><b>Windows v2.3.2</b> 공개 (26일)</li><li><b>Windows v2.3.3</b> 포터블 버전 공개 (27일)</li><li><b>Windows v2.3.4</b> 공개 (27일)</li></ul></li>
+      <li class="now rv"><h3>2026.12</h3><ul><li>서울 중구수어통역센터 시연 (4일)</li></ul></li>
     </ol>
     <button class="hist-nav next" id="histNext" type="button" aria-label="다음 기간"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
   </div>
 </section>
 
-<section class="sec alt" id="team">
+<section class="sec alt" id="awards">
+  <div class="wrap">
+    <div class="sh rv"><h2>수상과 현장</h2><p>SoundVisualizer로 받은 상과, 직접 찾아가 앱을 소개한 자리입니다</p></div>
+    <ul class="awgrid" data-stagger>
+      <li class="rv"><img src="/assets/img/a2aeba07d420.webp" alt="중구수어통역센터 회의실에서 여러 사람이 탁자에 모여 휴대폰과 노트북으로 SoundVisualizer를 써 보는 모습" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-12-04">2026.12.04</time><h3>서울 중구수어통역센터 시연</h3><p>센터를 찾아 휴대폰과 노트북으로 SoundVisualizer를 함께 써 보고 의견을 들었습니다.</p></li>
+      <li class="rv"><img src="/assets/img/9de1e1f1cfcf.webp" alt="제13회 전국ICT융합공모전 시상금 전달식 무대에서 SOVIS 팀원이 장려상 판을 받는 모습" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-25">2026.11.25</time><h3>제13회 전국 ICT융합 공모전 장려상</h3><p>과학기술정보통신부와 충청북도가 주최한 공모전입니다. 제5회 충북AI성과발표회의 시상금 전달식에서 상을 받았습니다.</p><a class="src" href="https://www.cctimes.kr/news/articleView.html?idxno=939686" target="_blank" rel="noopener">행사 기사 보기 (충청타임즈)<span class="sr"> (새 창)</span></a></li>
+      <li class="rv"><img src="/assets/img/03380c7b5fc9.webp" alt="2026년 장애인 분야 해커톤 대회 시상식 단체 사진" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-10">2026.11.10</time><h3>2026 장애인 분야 해커톤 입선</h3><p>한국장애인재단이 주최한 대회의 디지털 포용 분야 본선에서 입선했습니다.</p><a class="src" href="https://kfpd.org/36/4470" target="_blank" rel="noopener">재단 보도자료 보기<span class="sr"> (새 창)</span></a><span class="cr">사진: 한국장애인재단</span></li>
+      <li class="rv"><img src="/assets/img/edff0550b2d9.webp" alt="SOVIS 팀원 세 명이 은상 상금 판과 상장을 들고 선 모습" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-08-27">2026.08.27</time><h3>2026 달서 전국 대학생 AI활용 아이디어 콘테스트 은상</h3><p>대구 달서구가 연 콘테스트에서 전국 51개 대학의 아이디어 110건 가운데 은상을 받았습니다.</p><a class="src" href="https://news.skbroadband.com/news/articleView.html?idxno=236761" target="_blank" rel="noopener">시상식 보도 보기 (B tv 뉴스)<span class="sr"> (새 창)</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="team">
   <div class="wrap">
     <div class="sh rv"><h2>SOVIS를 만드는 사람들</h2><p>동국대학교 학생 세 명이 개발, AI, 디자인을 나누어 맡고 있습니다</p></div>
     <div class="team team-detail" data-stagger>
@@ -1695,7 +1720,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
   </div>
 </section>
 
-<section class="sec" id="faq">
+<section class="sec alt" id="faq">
   <div class="wrap">
     <div class="sh rv"><h2>자주 묻는 질문</h2><p>기기별 질문은 <a href="#android-faq">Android</a>, <a href="#windows-faq">Windows</a> 페이지에 있습니다</p></div>
     <div class="faq center rv">
@@ -1764,7 +1789,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
       <p class="gs-meta"><span>휴대폰 앱</span><span>Android 10 이상</span></p>
       <p class="gs-desc">영상, 음악, 게임 등 휴대폰에서 재생되는 소리를 화면 테두리에 그리고, 소리 종류마다 다른 진동으로도 알립니다. 외부 사운드 모드를 켜면 마이크로 주변 소리도 듣습니다.</p>
       <ul class="gs-checks"><li>진동 알림</li><li>외부 사운드 모드</li><li>18개 언어</li></ul>
-      <p class="gs-dl" data-dl-wrap><span class="k">누적 다운로드</span><b><span data-dl="android">298</span><small>회</small></b></p>
+      <p class="gs-dl" data-dl-wrap><span class="k">누적 다운로드</span><b><span data-dl="android">390</span><small>회</small></b></p>
       <div class="gs-btns">
         <a class="gs-store" href="https://m.onestore.co.kr/v2/ko-kr/app/0001013096" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>원스토어에서 받기<span class="sr"> (새 창)</span></a>
         <a href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>APK 받기<span class="sr"> (새 창)</span></a>
@@ -2002,7 +2027,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
       <p class="gs-meta"><span>컴퓨터 앱</span><span>Windows 10/11 64비트</span></p>
       <p class="gs-desc">컴퓨터에서 재생되는 모든 소리를 받아, 스테레오부터 7.1 채널까지 소리의 방향을 화면 위에 그립니다. ZIP을 받아 설치 없이 바로 실행합니다.</p>
       <ul class="gs-checks"><li>7.1 채널 방향</li><li>설치 없이 실행</li><li>화면 읽어주기 지원</li></ul>
-      <p class="gs-dl" data-dl-wrap><span class="k">누적 다운로드</span><b><span data-dl="windows">175</span><small>회</small></b></p>
+      <p class="gs-dl" data-dl-wrap><span class="k">누적 다운로드</span><b><span data-dl="windows">234</span><small>회</small></b></p>
       <div class="gs-btns">
         <a class="gs-store" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/download/SoundVisualizer_v2.3.4/SoundVisualizer_v2.3.4.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>기본 버전 받기 (ZIP)</a>
         <a href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/download/SoundVisualizer_v2.3.4/SoundVisualizer_v2.3.4_portable.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>포터블 받기</a>
@@ -2347,6 +2372,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
         <button type="button" data-f="listing" aria-pressed="false">외부 소개</button>
     </div>
     <ul class="nlist" data-stagger>
+          <li data-cat="research" class="rv"><a class="ni" href="#awards"><time datetime="2026-12-04">2026.12.04</time><span class="tag">검증</span><span><b>서울 중구수어통역센터 시연</b><span class="d">센터를 찾아 휴대폰과 노트북으로 SoundVisualizer를 함께 써 보고 의견을 들었습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></a></li>
           <li data-cat="listing" class="rv"><a class="ni" href="https://www.hearingtracker.com/apps/soundvisualizer" target="_blank" rel="noopener"><time datetime="2026-11-30">2026.11.30</time><span class="tag">외부 소개</span><span><b>HearingTracker 앱 목록에 실렸습니다</b><span class="d">난청·보청기 정보 사이트 HearingTracker의 앱 목록(소리 알림)에 SoundVisualizer가 올라갔습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/tag/SoundVisualizer_v2.3.4" target="_blank" rel="noopener"><time datetime="2026-11-27">2026.11.27</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Windows v2.3.4 공개</b><span class="d">포터블 버전이 앱 안의 업데이트로도 포터블 버전을 받아, 업데이트한 뒤에도 exe 하나 그대로 남습니다. 2.3 이상을 쓰고 있다면 런처를 열어 홈의 ‘지금 업데이트’로 바로 바꿀 수 있습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/tag/SoundVisualizer_v2.3.3" target="_blank" rel="noopener"><time datetime="2026-11-27">2026.11.27</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Windows v2.3.3 공개</b><span class="d">실행 파일 하나로 켜지는 포터블 버전을 함께 냅니다. 압축을 풀지 않고 zip 안에서 바로 열거나, exe만 복사해 PC방·학교 컴퓨터나 USB에서도 쓸 수 있습니다. 기본 버전은 지금처럼 압축을 풀어 씁니다. 2.3 이상을 쓰고 있다면 런처를 열어 홈의 ‘지금 업데이트’로 바로 바꿀 수 있습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
@@ -2354,6 +2380,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
           <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/tag/SoundVisualizer_v2.3.2" target="_blank" rel="noopener"><time datetime="2026-11-26">2026.11.26</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Windows v2.3.2 공개</b><span class="d">2.3.1에서 바뀐 앱 아이콘을 원래 SoundVisualizer 로고로 되돌렸습니다. 작업 표시줄·탐색기·알림 영역처럼 작게 보이는 곳에서도 고리가 잘 보입니다. 2.3 이상을 쓰고 있다면 런처를 열어 홈의 ‘지금 업데이트’로 바로 바꿀 수 있습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/tag/SoundVisualizer_v2.3.1" target="_blank" rel="noopener"><time datetime="2026-11-26">2026.11.26</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Windows v2.3.1 공개</b><span class="d">zip 판은 런처를 열 때 하루 한 번 새 버전을 확인하고, 홈의 ‘지금 업데이트’로 내려받아 바로 바꿉니다. 업데이트 확인은 ‘더 알아보기’ 탭에 있습니다. 런처를 최대화하거나 가장자리를 끌어 크기를 바꿀 수 있고, 기본 크기를 조금 키웠습니다. 탐색기와 작업 표시줄에서 아이콘이 잘 보이게 다시 그렸습니다. 2.3부터는 앱이 스스로 업데이트합니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/tag/v1.9.2" target="_blank" rel="noopener"><time datetime="2026-11-26">2026.11.26</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Android v1.9.2 공개</b><span class="d">독일어 등 긴 언어나 큰 글꼴에서 도움말 탭이 화면 밖에 남던 문제와, 작은 화면에서 튜토리얼 글이 잘리던 문제를 고쳤습니다. 16개 언어의 도움말을 최신 내용으로 맞추고, 새 휴대폰으로 옮길 때 설정만 옮기게 했습니다. v1.9.0 위에 그대로 설치되고 설정도 남습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
+          <li data-cat="award" class="rv"><a class="ni" href="https://www.cctimes.kr/news/articleView.html?idxno=939686" target="_blank" rel="noopener"><time datetime="2026-11-25">2026.11.25</time><span class="tag">수상</span><span><b>제13회 전국 ICT융합 공모전 장려상</b><span class="d">과학기술정보통신부와 충청북도가 주최한 공모전에서 SoundVisualizer로 장려상을 받았습니다. 제5회 충북AI성과발표회 시상금 전달식을 다룬 충청타임즈 기사로 이어집니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/tag/SoundVisualizer_v2.2" target="_blank" rel="noopener"><time datetime="2026-11-24">2026.11.24</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Windows v2.2 공개</b><span class="d">모니터를 두 대 이상 쓰면 설정 탭의 ‘표시할 모니터’에서 오버레이를 표시할 모니터를 선택할 수 있습니다. 실행 중에도 바로 옮겨 가고, 그 모니터의 연결이 끊기면 주 모니터에 표시합니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="listing" class="rv"><a class="ni" href="https://apps.microsoft.com/detail/9ngh48vcrfw2" target="_blank" rel="noopener"><time datetime="2026-11-22">2026.11.22</time><span class="tag">외부 소개</span><span><b>Microsoft Store에 출시했습니다</b><span class="d">SoundVisualizer for Windows를 Microsoft Store에서 받을 수 있습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="listing" class="rv"><a class="ni" href="https://m.onestore.co.kr/v2/ko-kr/app/0001013096" target="_blank" rel="noopener"><time datetime="2026-11-20">2026.11.20</time><span class="tag">외부 소개</span><span><b>원스토어에 출시했습니다</b><span class="d">SoundVisualizer for Android를 원스토어에서 받을 수 있습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
@@ -2366,15 +2393,14 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
           <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/tag/SoundVisualizer_v2.1.1" target="_blank" rel="noopener"><time datetime="2026-11-11">2026.11.11</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Windows v2.1.1 공개</b><span class="d">그림으로 선택하는 쉬운 설정을 더했습니다. 기침과 재채기까지 사람 소리로 묶고, 말소리가 시작되면 더 빨리 보여 줍니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/tag/v1.8.4" target="_blank" rel="noopener"><time datetime="2026-11-11">2026.11.11</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Android v1.8.4 공개</b><span class="d">말소리가 시작될 때 색이 깜빡이던 것을 없앴습니다. 튜토리얼 2쪽 설명을 하나로 맞추고, 사람 소리 이름과 여러 언어의 문구를 다듬었습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="listing" class="rv"><a class="ni" href="https://hub.xerj.org/corpus/sovis-team--soundvisualizer-windows" target="_blank" rel="noopener"><time datetime="2026-11-11">2026.11.11</time><span class="tag">외부 소개</span><span><b>SoundVisualizer for Windows가 XERJ Corpus Hub에 실렸습니다</b><span class="d">AI 코딩 에이전트가 코드를 쓰기 전에 찾아보는 공개 코드 색인입니다. 색 선택 창을 화면 읽어주기로 쓸 수 있게 만든 작업이 참고 예시로 실렸습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
-          <li data-cat="award" class="rv"><div class="ni"><time datetime="2026-11-10">2026.11.10</time><span class="tag">수상</span><span><b>2026 장애인 분야 해커톤 입선</b><span class="d">한국장애인재단 2026 장애인 분야 해커톤 디지털 포용 분야 본선에서 SoundVisualizer로 입선했습니다.</span></span></div></li>
+          <li data-cat="award" class="rv"><a class="ni" href="https://kfpd.org/36/4470" target="_blank" rel="noopener"><time datetime="2026-11-10">2026.11.10</time><span class="tag">수상</span><span><b>2026 장애인 분야 해커톤 입선</b><span class="d">한국장애인재단 2026 장애인 분야 해커톤 디지털 포용 분야 본선에서 SoundVisualizer로 입선했습니다. 재단 보도자료로 이어집니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
       <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/tag/v1.8.0" target="_blank" rel="noopener"><time datetime="2026-10-22">2026.10.22</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Android v1.8.0 공개</b><span class="d">그림으로 선택하는 쉬운 설정과 사람 소리 분류를 더하고, 사람 소리를 더 빨리 보여 줍니다. 잠금을 풀어도 그림이 보이지 않던 문제를 고쳤습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
           <li data-cat="research" class="rv"><a class="ni" href="#field"><time datetime="2026-10-21">2026.10.21</time><span class="tag">검증</span><span><b>국립서울농학교 Android 앱 실증</b><span class="d">청각장애 학생 6명이 Android 앱을 직접 써 보고 답했습니다. 6명 모두 소리 세기 표현이 이해하기 쉽다고 했고, 5명이 실제로 쓸 의향이 있다고 답했습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></a></li>
           <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/tag/SoundVisualizer_v2.0" target="_blank" rel="noopener"><time datetime="2026-10-15">2026.10.15</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Windows v2.0 공개</b><span class="d">분류 탭, 튜토리얼, 도움말, 화면 읽어주기 지원을 더하고, Android 앱에서 다듬은 AI 분류를 넣었습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
       <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/tag/v1.7.2" target="_blank" rel="noopener"><time datetime="2026-10-13">2026.10.13</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Android v1.7.2 공개</b><span class="d">모두에게 열린 분류 탭과 잠금 화면 위협음 알림을 담은 v1.7에서, 색이 바뀌는 반응을 조금 더 빠르게 했습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
       <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/tag/v1.6.0" target="_blank" rel="noopener"><time datetime="2026-10-06">2026.10.06</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Android v1.6.0 공개</b><span class="d">주변 소리를 듣는 외부 사운드 모드와 튜토리얼을 더하고, AI 분류를 더 정확하게 다듬었습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
       <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/tag/v1.0.0" target="_blank" rel="noopener"><time datetime="2026-09-15">2026.09.15</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Android v1.0.0 공개</b><span class="d">Windows 버전의 구조를 휴대폰으로 옮긴 첫 완성 버전을 공개했습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
-      <li data-cat="award" class="rv"><div class="ni"><time datetime="2026">2026</time><span class="tag">수상</span><span><b>2026 달서 전국 대학생 AI활용 아이디어 콘테스트 은상</b><span class="d">SoundVisualizer로 은상을 받았습니다.</span></span></div></li>
-      <li data-cat="award" class="rv"><div class="ni"><time datetime="2026">2026</time><span class="tag">수상</span><span><b>제13회 전국 ICT융합 공모전 장려상</b><span class="d">SoundVisualizer로 장려상을 받았습니다.</span></span></div></li>
+      <li data-cat="award" class="rv"><a class="ni" href="https://news.skbroadband.com/news/articleView.html?idxno=236761" target="_blank" rel="noopener"><time datetime="2026-08-27">2026.08.27</time><span class="tag">수상</span><span><b>2026 달서 전국 대학생 AI활용 아이디어 콘테스트 은상</b><span class="d">대구 달서구가 연 콘테스트에서 전국 51개 대학의 아이디어 110건 가운데 SoundVisualizer로 은상을 받았습니다. 시상식 보도로 이어집니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
       <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/tag/SoundVisualizer_v1.1" target="_blank" rel="noopener"><time datetime="2026-08-26">2026.08.26</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Windows v1.1 공개</b><span class="d">7.1 채널 그리기와 성능을 다듬고, AI 소리 분류와 편집 화면을 손봤습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
       <li data-cat="release" class="rv"><a class="ni" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/tag/v1" target="_blank" rel="noopener"><time datetime="2026-06-03">2026.06.03</time><span class="tag">릴리스</span><span><b>SoundVisualizer for Windows v1.0 공개</b><span class="d">소스 코드를 AGPL-3.0으로 공개하고 첫 정식 버전을 배포했습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span class="sr"> (새 창)</span></a></li>
       <li data-cat="research" class="rv"><a class="ni" href="#tests"><time datetime="2026-05-29">2026.05.29</time><span class="tag">검증</span><span><b>국립서울농학교 2차 사용자 테스트</b><span class="d">같은 청각장애 학생 6명이 네 항목 모두 긍정으로 답했습니다.</span></span><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></a></li>
@@ -2388,7 +2414,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
 
 <footer class="ft">
   <div class="ft-map">
-    <div><h3>소개</h3><ul><li><a href="#intro">SOVIS 소개</a></li><li><a href="#values">우리의 가치</a></li><li><a href="#history">걸어온 길</a></li><li><a href="#team">팀</a></li></ul></div>
+    <div><h3>소개</h3><ul><li><a href="#intro">SOVIS 소개</a></li><li><a href="#values">우리의 가치</a></li><li><a href="#history">걸어온 길</a></li><li><a href="#awards">수상과 현장</a></li><li><a href="#team">팀</a></li></ul></div>
     <div><h3>제품</h3><ul><li><a href="#/android">Android 버전</a></li><li><a href="#/windows">Windows 버전</a></li><li><a href="#demo">체험하기</a></li><li><a href="#android-compare">두 버전 비교</a></li></ul></div>
     <div><h3>기술</h3><ul><li><a href="#how">작동 원리</a></li><li><a href="#modes">표현 모드</a></li><li><a href="#principles">설계 원칙</a></li></ul></div>
     <div><h3>검증</h3><ul><li><a href="#tests">사용자 테스트</a></li><li><a href="#field">당사자 실증</a></li></ul></div>
