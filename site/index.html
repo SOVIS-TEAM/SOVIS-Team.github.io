@@ -646,7 +646,11 @@ body{touch-action:manipulation}
 .awgrid time{display:block;margin-top:18px;font-size:13.5px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
 .awgrid h3{margin-top:6px;font-size:17px;font-weight:700;letter-spacing:-.028em;line-height:1.45}
 .awgrid p{margin-top:6px;font-size:15px;line-height:1.7;color:var(--ink-2)}
-.awgrid .src{margin-top:10px;font-size:14.5px;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.awgrid .srch{margin-top:12px;font-size:13px;font-weight:700;color:var(--ink-3)}
+.awgrid .awsrc{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.awgrid .awsrc li{display:block}
+.awgrid .awsrc a{font-size:14.5px;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.awgrid .awsrc time{display:inline;margin:0 0 0 6px;font-size:13px;font-weight:500;color:var(--ink-3)}
 .awgrid .cr{margin-top:6px;font-size:13px;color:var(--ink-3)}
 @media(max-width:1000px){.awgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.awgrid{grid-template-columns:minmax(0,1fr)}}
@@ -1564,13 +1568,13 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
   </div>
 </section>
 
-<section class="dlc" aria-labelledby="dlcH" data-dl-wrap>
+<section class="dlc" aria-labelledby="dlcH" data-dl-wrap hidden>
   <div class="dlc-in"><div class="dlc-box">
     <div class="nws-head"><h2 id="dlcH">누적 다운로드</h2><span class="dlc-src">GitHub Releases 기준</span></div>
     <ul class="dlc-list">
-      <li><div class="it"><span class="k">전체</span><b><span data-dl="all">624</span><small>회</small></b></div></li>
-      <li><a class="it" href="#/android"><span class="k">Android</span><b><span data-dl="android">390</span><small>회</small></b></a></li>
-      <li><a class="it" href="#/windows"><span class="k">Windows</span><b><span data-dl="windows">234</span><small>회</small></b></a></li>
+      <li><div class="it"><span class="k">전체</span><b><span data-dl="all">0</span><small>회</small></b></div></li>
+      <li><a class="it" href="#/android"><span class="k">Android</span><b><span data-dl="android">0</span><small>회</small></b></a></li>
+      <li><a class="it" href="#/windows"><span class="k">Windows</span><b><span data-dl="windows">0</span><small>회</small></b></a></li>
     </ul>
   </div></div>
 </section>
@@ -1681,9 +1685,9 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
     <div class="sh rv"><h2>수상과 현장</h2><p>SoundVisualizer로 받은 상과, 직접 찾아가 앱을 소개한 자리입니다</p></div>
     <ul class="awgrid" data-stagger>
       <li class="rv"><img src="/assets/img/a2aeba07d420.webp" alt="중구수어통역센터 회의실에서 여러 사람이 탁자에 모여 휴대폰과 노트북으로 SoundVisualizer를 써 보는 모습" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-12-04">2026.12.04</time><h3>서울 중구수어통역센터 시연</h3><p>센터를 찾아 휴대폰과 노트북으로 SoundVisualizer를 함께 써 보고 의견을 들었습니다.</p></li>
-      <li class="rv"><img src="/assets/img/9de1e1f1cfcf.webp" alt="제13회 전국ICT융합공모전 시상금 전달식 무대에서 SOVIS 팀원이 장려상 판을 받는 모습" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-25">2026.11.25</time><h3>제13회 전국 ICT융합 공모전 장려상</h3><p>과학기술정보통신부와 충청북도가 주최한 공모전입니다. 제5회 충북AI성과발표회의 시상금 전달식에서 상을 받았습니다.</p><a class="src" href="https://www.cctimes.kr/news/articleView.html?idxno=939686" target="_blank" rel="noopener">행사 기사 보기 (충청타임즈)<span class="sr"> (새 창)</span></a></li>
-      <li class="rv"><img src="/assets/img/03380c7b5fc9.webp" alt="2026년 장애인 분야 해커톤 대회 시상식 단체 사진" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-10">2026.11.10</time><h3>2026 장애인 분야 해커톤 입선</h3><p>한국장애인재단이 주최한 대회의 디지털 포용 분야 본선에서 입선했습니다.</p><a class="src" href="https://kfpd.org/36/4470" target="_blank" rel="noopener">재단 보도자료 보기<span class="sr"> (새 창)</span></a><span class="cr">사진: 한국장애인재단</span></li>
-      <li class="rv"><img src="/assets/img/edff0550b2d9.webp" alt="SOVIS 팀원 세 명이 은상 상금 판과 상장을 들고 선 모습" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-08-27">2026.08.27</time><h3>2026 달서 전국 대학생 AI활용 아이디어 콘테스트 은상</h3><p>대구 달서구가 연 콘테스트에서 전국 51개 대학의 아이디어 110건 가운데 은상을 받았습니다.</p><a class="src" href="https://news.skbroadband.com/news/articleView.html?idxno=236761" target="_blank" rel="noopener">시상식 보도 보기 (B tv 뉴스)<span class="sr"> (새 창)</span></a></li>
+      <li class="rv"><img src="/assets/img/9de1e1f1cfcf.webp" alt="제13회 전국ICT융합공모전 시상금 전달식 무대에서 SOVIS 팀원이 장려상 판을 받는 모습" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-25">2026.11.25</time><h3>제13회 전국 ICT융합 공모전 장려상</h3><p>과학기술정보통신부와 충청북도가 주최한 공모전입니다. 제5회 충북AI성과발표회의 시상금 전달식에서 상을 받았습니다.</p><p class="srch">관련 기사</p><ul class="awsrc"><li><a href="https://www.cctimes.kr/news/articleView.html?idxno=939686" target="_blank" rel="noopener">충청타임즈<span class="sr"> (새 창)</span></a><time datetime="2026-11-29">11.29</time></li><li><a href="https://www.cctimes.kr/news/articleView.html?idxno=937719" target="_blank" rel="noopener">충청타임즈 개최 예고<span class="sr"> (새 창)</span></a><time datetime="2026-11-17">11.17</time></li></ul></li>
+      <li class="rv"><img src="/assets/img/03380c7b5fc9.webp" alt="2026년 장애인 분야 해커톤 대회 시상식 단체 사진" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-10">2026.11.10</time><h3>2026 장애인 분야 해커톤 입선</h3><p>한국장애인재단이 주최한 대회의 디지털 포용 분야 본선에서 입선했습니다.</p><p class="srch">관련 기사</p><ul class="awsrc"><li><a href="https://kfpd.org/36/4470" target="_blank" rel="noopener">한국장애인재단 보도자료<span class="sr"> (새 창)</span></a><time datetime="2026-11-11">11.11</time></li><li><a href="https://www.ablenews.co.kr/news/articleView.html?idxno=234560" target="_blank" rel="noopener">에이블뉴스<span class="sr"> (새 창)</span></a><time datetime="2026-11-11">11.11</time></li><li><a href="https://www.welfarenews.net/news/articleView.html?idxno=212818" target="_blank" rel="noopener">웰페어뉴스<span class="sr"> (새 창)</span></a><time datetime="2026-11-11">11.11</time></li><li><a href="http://www.beyondpost.co.kr/view.php?ud=20261111154213495146a9e4dd7f_30" target="_blank" rel="noopener">비욘드포스트<span class="sr"> (새 창)</span></a><time datetime="2026-11-11">11.11</time></li></ul><span class="cr">사진: 한국장애인재단</span></li>
+      <li class="rv"><img src="/assets/img/edff0550b2d9.webp" alt="SOVIS 팀원 세 명이 은상 상금 판과 상장을 들고 선 모습" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-08-27">2026.08.27</time><h3>2026 달서 전국 대학생 AI활용 아이디어 콘테스트 은상</h3><p>대구 달서구가 연 콘테스트에서 전국 51개 대학의 아이디어 110건 가운데 은상을 받았습니다.</p><p class="srch">관련 기사</p><ul class="awsrc"><li><a href="https://news.skbroadband.com/news/articleView.html?idxno=236761" target="_blank" rel="noopener">B tv 뉴스<span class="sr"> (새 창)</span></a><time datetime="2026-09-02">09.02</time></li><li><a href="https://www.koreasisailbo.com/2370970" target="_blank" rel="noopener">시사일보<span class="sr"> (새 창)</span></a><time datetime="2026-09-02">09.02</time></li><li><a href="https://www.gukjenews.com/news/articleView.html?idxno=3683327" target="_blank" rel="noopener">국제뉴스<span class="sr"> (새 창)</span></a><time datetime="2026-09-03">09.03</time></li></ul></li>
     </ul>
   </div>
 </section>
@@ -1789,7 +1793,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
       <p class="gs-meta"><span>휴대폰 앱</span><span>Android 10 이상</span></p>
       <p class="gs-desc">영상, 음악, 게임 등 휴대폰에서 재생되는 소리를 화면 테두리에 그리고, 소리 종류마다 다른 진동으로도 알립니다. 외부 사운드 모드를 켜면 마이크로 주변 소리도 듣습니다.</p>
       <ul class="gs-checks"><li>진동 알림</li><li>외부 사운드 모드</li><li>18개 언어</li></ul>
-      <p class="gs-dl" data-dl-wrap><span class="k">누적 다운로드</span><b><span data-dl="android">390</span><small>회</small></b></p>
+      <p class="gs-dl" data-dl-wrap hidden><span class="k">누적 다운로드</span><b><span data-dl="android">0</span><small>회</small></b></p>
       <div class="gs-btns">
         <a class="gs-store" href="https://m.onestore.co.kr/v2/ko-kr/app/0001013096" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>원스토어에서 받기<span class="sr"> (새 창)</span></a>
         <a href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>APK 받기<span class="sr"> (새 창)</span></a>
@@ -2027,7 +2031,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
       <p class="gs-meta"><span>컴퓨터 앱</span><span>Windows 10/11 64비트</span></p>
       <p class="gs-desc">컴퓨터에서 재생되는 모든 소리를 받아, 스테레오부터 7.1 채널까지 소리의 방향을 화면 위에 그립니다. ZIP을 받아 설치 없이 바로 실행합니다.</p>
       <ul class="gs-checks"><li>7.1 채널 방향</li><li>설치 없이 실행</li><li>화면 읽어주기 지원</li></ul>
-      <p class="gs-dl" data-dl-wrap><span class="k">누적 다운로드</span><b><span data-dl="windows">234</span><small>회</small></b></p>
+      <p class="gs-dl" data-dl-wrap hidden><span class="k">누적 다운로드</span><b><span data-dl="windows">0</span><small>회</small></b></p>
       <div class="gs-btns">
         <a class="gs-store" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/download/SoundVisualizer_v2.3.4/SoundVisualizer_v2.3.4.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>기본 버전 받기 (ZIP)</a>
         <a href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/download/SoundVisualizer_v2.3.4/SoundVisualizer_v2.3.4_portable.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>포터블 받기</a>

@@ -646,7 +646,11 @@ body{touch-action:manipulation}
 .awgrid time{display:block;margin-top:18px;font-size:13.5px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
 .awgrid h3{margin-top:6px;font-size:17px;font-weight:700;letter-spacing:-.028em;line-height:1.45}
 .awgrid p{margin-top:6px;font-size:15px;line-height:1.7;color:var(--ink-2)}
-.awgrid .src{margin-top:10px;font-size:14.5px;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.awgrid .srch{margin-top:12px;font-size:13px;font-weight:700;color:var(--ink-3)}
+.awgrid .awsrc{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.awgrid .awsrc li{display:block}
+.awgrid .awsrc a{font-size:14.5px;font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.awgrid .awsrc time{display:inline;margin:0 0 0 6px;font-size:13px;font-weight:500;color:var(--ink-3)}
 .awgrid .cr{margin-top:6px;font-size:13px;color:var(--ink-3)}
 @media(max-width:1000px){.awgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.awgrid{grid-template-columns:minmax(0,1fr)}}
@@ -1564,13 +1568,13 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
   </div>
 </section>
 
-<section class="dlc" aria-labelledby="dlcH" data-dl-wrap>
+<section class="dlc" aria-labelledby="dlcH" data-dl-wrap hidden>
   <div class="dlc-in"><div class="dlc-box">
     <div class="nws-head"><h2 id="dlcH">Total downloads</h2><span class="dlc-src">From GitHub Releases</span></div>
     <ul class="dlc-list">
-      <li><div class="it"><span class="k">All</span><b><span data-dl="all">624</span></b></div></li>
-      <li><a class="it" href="#/android"><span class="k">Android</span><b><span data-dl="android">390</span></b></a></li>
-      <li><a class="it" href="#/windows"><span class="k">Windows</span><b><span data-dl="windows">234</span></b></a></li>
+      <li><div class="it"><span class="k">All</span><b><span data-dl="all">0</span></b></div></li>
+      <li><a class="it" href="#/android"><span class="k">Android</span><b><span data-dl="android">0</span></b></a></li>
+      <li><a class="it" href="#/windows"><span class="k">Windows</span><b><span data-dl="windows">0</span></b></a></li>
     </ul>
   </div></div>
 </section>
@@ -1681,9 +1685,9 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
     <div class="sh rv"><h2>Awards and visits</h2><p>Prizes SoundVisualizer has won, and places we visited to show the app</p></div>
     <ul class="awgrid" data-stagger>
       <li class="rv"><img src="/assets/img/a2aeba07d420.webp" alt="People gathered around a table in a meeting room at the Jung-gu Sign Language Interpretation Center, trying SoundVisualizer on phones and a laptop" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-12-04">2026.12.04</time><h3>Demo at the Jung-gu Sign Language Interpretation Center, Seoul</h3><p>We visited the center, tried SoundVisualizer together on phones and a laptop, and heard feedback.</p></li>
-      <li class="rv"><img src="/assets/img/9de1e1f1cfcf.webp" alt="A SOVIS member receives the Encouragement Award board on stage at the prize ceremony of the 13th National ICT Convergence Contest" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-25">2026.11.25</time><h3>Encouragement Award, 13th National ICT Convergence Contest</h3><p>The contest is hosted by the Ministry of Science and ICT and Chungcheongbuk-do Province. We received the award at the prize ceremony of the 5th Chungbuk AI Achievement Presentation.</p><a class="src" href="https://www.cctimes.kr/news/articleView.html?idxno=939686" target="_blank" rel="noopener">Read the event article (Chungcheong Times, Korean)<span class="sr"> (opens in a new tab)</span></a></li>
-      <li class="rv"><img src="/assets/img/03380c7b5fc9.webp" alt="Group photo at the award ceremony of the 2026 Disability Hackathon" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-10">2026.11.10</time><h3>Honorable Mention at the 2026 Disability Hackathon</h3><p>Honorable Mention in the finals of the Digital Inclusion track at the 2026 Disability Hackathon, hosted by the KFPD.</p><a class="src" href="https://kfpd.org/36/4470" target="_blank" rel="noopener">Read the KFPD press release (Korean)<span class="sr"> (opens in a new tab)</span></a><span class="cr">Photo: Korea Foundation for Persons with Disabilities</span></li>
-      <li class="rv"><img src="/assets/img/edff0550b2d9.webp" alt="Three SOVIS members holding the Silver Prize board and certificate" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-08-27">2026.08.27</time><h3>Silver Prize, 2026 Dalseo Nationwide College Student AI Application Idea Contest</h3><p>Won the Silver Prize among 110 ideas from 51 universities in the contest held by Dalseo-gu, Daegu.</p><a class="src" href="https://news.skbroadband.com/news/articleView.html?idxno=236761" target="_blank" rel="noopener">Read the ceremony report (B tv news, Korean)<span class="sr"> (opens in a new tab)</span></a></li>
+      <li class="rv"><img src="/assets/img/9de1e1f1cfcf.webp" alt="A SOVIS member receives the Encouragement Award board on stage at the prize ceremony of the 13th National ICT Convergence Contest" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-25">2026.11.25</time><h3>Encouragement Award, 13th National ICT Convergence Contest</h3><p>The contest is hosted by the Ministry of Science and ICT and Chungcheongbuk-do Province. We received the award at the prize ceremony of the 5th Chungbuk AI Achievement Presentation.</p><p class="srch">Coverage (in Korean)</p><ul class="awsrc"><li><a href="https://www.cctimes.kr/news/articleView.html?idxno=939686" target="_blank" rel="noopener">Chungcheong Times<span class="sr"> (opens in a new tab)</span></a><time datetime="2026-11-29">11.29</time></li><li><a href="https://www.cctimes.kr/news/articleView.html?idxno=937719" target="_blank" rel="noopener">Chungcheong Times, preview<span class="sr"> (opens in a new tab)</span></a><time datetime="2026-11-17">11.17</time></li></ul></li>
+      <li class="rv"><img src="/assets/img/03380c7b5fc9.webp" alt="Group photo at the award ceremony of the 2026 Disability Hackathon" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-11-10">2026.11.10</time><h3>Honorable Mention at the 2026 Disability Hackathon</h3><p>Honorable Mention in the finals of the Digital Inclusion track at the 2026 Disability Hackathon, hosted by the KFPD.</p><p class="srch">Coverage (in Korean)</p><ul class="awsrc"><li><a href="https://kfpd.org/36/4470" target="_blank" rel="noopener">KFPD press release<span class="sr"> (opens in a new tab)</span></a><time datetime="2026-11-11">11.11</time></li><li><a href="https://www.ablenews.co.kr/news/articleView.html?idxno=234560" target="_blank" rel="noopener">Able News<span class="sr"> (opens in a new tab)</span></a><time datetime="2026-11-11">11.11</time></li><li><a href="https://www.welfarenews.net/news/articleView.html?idxno=212818" target="_blank" rel="noopener">Welfare News<span class="sr"> (opens in a new tab)</span></a><time datetime="2026-11-11">11.11</time></li><li><a href="http://www.beyondpost.co.kr/view.php?ud=20261111154213495146a9e4dd7f_30" target="_blank" rel="noopener">Beyond Post<span class="sr"> (opens in a new tab)</span></a><time datetime="2026-11-11">11.11</time></li></ul><span class="cr">Photo: Korea Foundation for Persons with Disabilities</span></li>
+      <li class="rv"><img src="/assets/img/edff0550b2d9.webp" alt="Three SOVIS members holding the Silver Prize board and certificate" width="720" height="480" loading="lazy" decoding="async"><time datetime="2026-08-27">2026.08.27</time><h3>Silver Prize, 2026 Dalseo Nationwide College Student AI Application Idea Contest</h3><p>Won the Silver Prize among 110 ideas from 51 universities in the contest held by Dalseo-gu, Daegu.</p><p class="srch">Coverage (in Korean)</p><ul class="awsrc"><li><a href="https://news.skbroadband.com/news/articleView.html?idxno=236761" target="_blank" rel="noopener">B tv news<span class="sr"> (opens in a new tab)</span></a><time datetime="2026-09-02">09.02</time></li><li><a href="https://www.koreasisailbo.com/2370970" target="_blank" rel="noopener">Sisa Ilbo<span class="sr"> (opens in a new tab)</span></a><time datetime="2026-09-02">09.02</time></li><li><a href="https://www.gukjenews.com/news/articleView.html?idxno=3683327" target="_blank" rel="noopener">Gukje News<span class="sr"> (opens in a new tab)</span></a><time datetime="2026-09-03">09.03</time></li></ul></li>
     </ul>
   </div>
 </section>
@@ -1789,7 +1793,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
       <p class="gs-meta"><span>Phone app</span><span>Android 10 or later</span></p>
       <p class="gs-desc">Draws the sound playing on your phone, from videos, music, games and more, around the edge of the screen, and gives each sound type its own vibration. Turn on External sound mode and it also listens to the sounds around you through the microphone.</p>
       <ul class="gs-checks"><li>Vibration alerts</li><li>External sound mode</li><li>18 languages</li></ul>
-      <p class="gs-dl" data-dl-wrap><span class="k">Downloads so far</span><b><span data-dl="android">390</span></b></p>
+      <p class="gs-dl" data-dl-wrap hidden><span class="k">Downloads so far</span><b><span data-dl="android">0</span></b></p>
       <div class="gs-btns">
         <a class="gs-store" href="https://m.onestore.co.kr/v2/ko-kr/app/0001013096" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>Get it on ONE store (Korea)<span class="sr"> (opens in a new tab)</span></a>
         <a href="https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download APK<span class="sr"> (opens in a new tab)</span></a>
@@ -2027,7 +2031,7 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:6
       <p class="gs-meta"><span>Computer app</span><span>Windows 10/11, 64-bit</span></p>
       <p class="gs-desc">Captures all the sound playing on your computer and draws its direction on the screen, from stereo up to 7.1 channels. Download the ZIP and run it without installing.</p>
       <ul class="gs-checks"><li>7.1-channel direction</li><li>Runs without installing</li><li>Screen reader support</li></ul>
-      <p class="gs-dl" data-dl-wrap><span class="k">Downloads so far</span><b><span data-dl="windows">234</span></b></p>
+      <p class="gs-dl" data-dl-wrap hidden><span class="k">Downloads so far</span><b><span data-dl="windows">0</span></b></p>
       <div class="gs-btns">
         <a class="gs-store" href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/download/SoundVisualizer_v2.3.4/SoundVisualizer_v2.3.4.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Standard version (ZIP)</a>
         <a href="https://github.com/SOVIS-Team/SoundVisualizer-Windows/releases/download/SoundVisualizer_v2.3.4/SoundVisualizer_v2.3.4_portable.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Portable version</a>
