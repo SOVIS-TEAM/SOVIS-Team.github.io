@@ -937,7 +937,7 @@ body.view-home main{padding-top:0}
 .sub a:hover,.sub a:focus-visible{color:var(--ink)}
 .megabg{position:absolute;z-index:1;top:var(--gnbh);left:0;right:0;height:0;overflow:hidden;background:#fff;visibility:hidden;
   transition:height .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,visibility 0s linear .35s}
-.gnb.mega .megabg{height:236px;visibility:visible;border-bottom:1px solid #E6E8EE;box-shadow:0 26px 40px -34px rgba(8,12,24,.45);transition:height .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,visibility 0s}
+.gnb.mega .megabg{height:var(--megah,236px);visibility:visible;border-bottom:1px solid #E6E8EE;box-shadow:0 26px 40px -34px rgba(8,12,24,.45);transition:height .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,visibility 0s}
 .util{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:700;color:var(--ink);flex:none;transition:color .35s}
 .util a{color:inherit}
 .util a:hover{text-decoration:underline;text-underline-offset:4px}
@@ -3620,7 +3620,9 @@ navMenu.addEventListener("click", function(e){
    ============================================================ */
 var gnb=document.getElementById("gnb"), gnbNav=document.getElementById("gnbNav");
 var currentView="home";
-function megaOn(on){ gnb.classList.toggle("mega", on); }
+/* 메뉴 판 높이를 가장 긴 하위 메뉴에 맞춥니다. 항목이 늘어도 판 밖으로 나오지 않습니다. */
+function megaFit(){ var h=0; [].forEach.call(gnb.querySelectorAll(".menu .sub"), function(s){ h=Math.max(h, s.offsetHeight); }); if(h) gnb.style.setProperty("--megah", Math.max(236, Math.ceil(h)+30)+"px"); }
+function megaOn(on){ if(on) megaFit(); gnb.classList.toggle("mega", on); }
 gnbNav.addEventListener("mouseenter", function(){ megaOn(true); });
 gnb.addEventListener("mouseleave", function(){ if(!gnb.contains(document.activeElement)) megaOn(false); });
 gnb.addEventListener("focusin", function(e){ if(gnbNav.contains(e.target)) megaOn(true); });
